@@ -2,7 +2,7 @@ Welcome to the npdc-publication wiki!
 
 
 [Background](https://github.com/npolar/npdc-sighting/wiki/helpfile#background) <br />
-[Login](https://github.com/npolar/npdc-publication/wiki/helpfile#login) <br />
+[Login](https://github.com/npolar/npdc-sighting/wiki/helpfile#login) <br />
 [Language](https://github.com/npolar/npdc-publication/wiki/helpfile#language) <br />
 [Get started](https://github.com/npolar/npdc-publication/wiki/helpfile#get-started)<br />
 [Contact](https://github.com/npolar/npdc-publication/wiki/helpfile#contact) <br />
