@@ -34,6 +34,11 @@ A DOI is a permanent id to a paper, dataset or similar. That means if you have t
 
 Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If not, fill in title. 
 
+[[https://github.com/npolar/npdc-publication/blob/master/docs/img/Save_delete_expand_small.png |alt="expand, contract, remove elements"]]
+
+
+
+
 ###Publication details
 ###People
 ###Organisations
