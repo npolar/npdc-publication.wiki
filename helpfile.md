@@ -34,8 +34,6 @@ A DOI is a permanent id to a paper, dataset or similar. That means if you have t
 
 Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If you receive an error message or nothing happens, something has gone wrong. If so, contact the Environmental Data Section. If necessary, you may have to fill in the information manually. 
 
-[[https://github.com/npolar/npdc-publication/blob/master/docs/img/Save_delete_expand_small.png |alt="expand, contract, remove elements"]]
-
 **Title:** Publication title
 
 ###Publication details
@@ -43,7 +41,33 @@ Usually these are also filled in from the DOI. If not fill in the details.
 
 **Publication type:** Choose between peer-reviewed, book, editorial, in-book, in-report etc. It is mandatory to provide metadata for all peer-reviewed publications.
 
-**Published:** The date the publication was published in print. If the publication only exist online, use the date it was published online.
+**Published:** The date the publication was published in print. If the publication only exist online, use the date it was published online. Use YYYY-MM-DD.
+
+**Journal, name:** Name of journal, alt newspaper, magazine etc.
+
+**NP series:** If the publication is an NP series report, please name the series here.
+
+**Series:** Name of the report series, alt name of the university report for PhD or master thesis.
+
+**Series no:** Add the publication number/ID of the series.
+
+**Volume:** Volume is the year or the number of years the publication has existed.
+
+**Issue:** Usually the number of the journal for that year.
+
+**Article no:** Some papers use article no instead of page numbers, especially if it is only a web publication.
+
+**Supplement:** Some journals
+
+**Total number of pages:** Some journals only use the number of pages to refer to a publication, rather than the actual page number.
+
+**OR from page to page:** Add start page in one line and another for the ending page. You can add more elements by clicking on the blue "+"-button. Alternatively, you may minimize or delete an entry by clicking on the "three lines" icon to the right (see picture below).
+
+[[https://github.com/npolar/npdc-publication/blob/master/docs/img/Save_delete_expand_small.png |alt="expand, contract, remove elements"]]
+
+**issn:** Add ISSN number if the publication has one.
+
+**isbn:** If it is a book/booklet, the publcation most likely has a ISBN number.
 
 ###People
 Fill in names of all authors.
