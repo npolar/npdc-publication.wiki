@@ -8,7 +8,7 @@ Welcome to the npdc-publication wiki!
 [Contact](https://github.com/npolar/npdc-publication/wiki/helpfile#contact) <br />
 
 [Tabs](https://github.com/npolar/npdc-publication/wiki/helpfile#tabs) <br />
-- [Title&ID](https://github.com/npolar/npdc-publication/wiki/helpfile#title&id) <br />
+- [Title&ID](https://github.com/npolar/npdc-publication/wiki/helpfile#titleid) <br />
 - [Publication details](https://github.com/npolar/npdc-publication/wiki/helpfile#publication-details) <br />
 - [People](https://github.com/npolar/npdc-publication/wiki/helpfile#people) <br />
 - [Organisations](https://github.com/npolar/npdc-publication/wiki/helpfile#organisations) <br />
