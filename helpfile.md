@@ -40,11 +40,29 @@ Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh
 
 
 ###Publication details
+Usually these are also filled in from the DOI. If not fill in the details. 
+
 ###People
+Fill in names of all authors.
+
+For NPI staff, use: id: "npolar.no" email: <your e-mail name and @npolar.no>, f.ex. siri.uldal@npolar.no Remember that you have only one e-mail address option - it is the same as your login name. If you use another version, the publication will not show on your employee-page under "npolar.no" 
+
 ###Organisations
+if you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: npolar.no name: Norsk Polarinstitutt (alt Norwegian Polar Institute) roles: originator 
+
 ###Summaries
+abstract: The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI). overview for non-scientists: This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally. 
+
 ###Metadata
+NPI topics: tags to categorize the paper on NPIs home pages. tags: Free-text tags to make it easier to find the paper during search. NP research station: Fill in name of the research station if your paper is affiliated with any. draft: Set to "yes" the entry is only visible on the NPI Intranet, if "no" it will be visible on your employee page and NPI publication search. 
+
 ###Links
+rel: affiliations with the paper. F.ex. related dataset, project etc. href: The link itself, f.ex. link to a project, https://data.npolar.no/project/207f3a4c-0757-473b-8bf9-b4f738798425 hreflang: Usually en (English) or no (Norwegian) title: The link title f.ex the project or dataset name. type: use "text/html" or leave blank. 
+
 ###Files
+Upload files related, usually the publication itself, usually in pdf format. Please upload the paper if it lacks a DOI nor is already uploaded in Brage.
+
+NOTE: For all projects, publications and datasets: The parameter "Draft" (Tab "metadata") should be set to "yes" if you do not want the information to be visible on the Internet. 
 
 ##Contact
+Contact Environmental Data Section
