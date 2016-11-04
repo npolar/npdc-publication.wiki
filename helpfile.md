@@ -28,11 +28,11 @@ If you do not see any green buttons to the right at all when you are logged in, 
 
 ##Tabs
 ###Title&ID
-When you have opened the publication for editing, start with filling in the DOI if applicable. An example of a DOI: 10.1016/j.coldregions.2016.06.006. Some journals write DOIs as "http://dx.doi.org/10.1016/j.coldregions.2016.06.006". If so, please do NOT include the prefix "http://dx.doi.org/" since it is only the resolver web address.
+When you have opened the publication for editing, start by filling in the DOI if applicable. An example of a DOI: "10.1016/j.coldregions.2016.06.006". Some journals write DOIs as "http://dx.doi.org/10.1016/j.coldregions.2016.06.006". If so, please do NOT include the prefix "http://dx.doi.org/" since it is only the resolver web address.
 
-A DOI is a permanent id to a paper, dataset or similar. That means if you have the DOI, you should be able to put "http://dx.doi.org/" in front of it, put it in the browser link search field and get the paper. F.ex. to search for DOI 10.1016/j.coldregions.2016.06.006 you use link "http://dx.doi.org/10.1016/j.coldregions.2016.06.006" for search.
+A DOI is a permanent id to a paper, dataset or similar. That means if you have the DOI, you should be able to put "http://dx.doi.org/" in front of it, put it in the browser link search field and receive the paper. F.ex. to search for DOI 10.1016/j.coldregions.2016.06.006 you use link "http://dx.doi.org/10.1016/j.coldregions.2016.06.006" for search.
 
-Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If not, fill in title. 
+Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If you receive an error message or nothing happens, something has gone wrong. If so, contact the Environmental Data Section. If necessary, you many have to fill in the information manually. 
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/Save_delete_expand_small.png |alt="expand, contract, remove elements"]]
 
@@ -65,4 +65,4 @@ Upload files related, usually the publication itself, usually in pdf format. Ple
 NOTE: For all projects, publications and datasets: The parameter "Draft" (Tab "metadata") should be set to "yes" if you do not want the information to be visible on the Internet. 
 
 ##Contact
-Contact Environmental Data Section
+Contact Environmental Data Section if you have problems or need help.
