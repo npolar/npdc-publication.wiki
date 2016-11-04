@@ -7,6 +7,9 @@ To enter a new publication in the database – or to update/edit a previous entr
 
 When logged in, select "Publications" in the navigations menu ("cube"-icon, third button from top right). 
 
+
+[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/Login.png | alt="How to login"]]
+
 ##Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
