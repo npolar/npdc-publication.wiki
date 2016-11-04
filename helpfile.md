@@ -20,8 +20,20 @@ To enter a new record, choose "New" - the green "+"-icon button to the right (se
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/New_small.png |alt="Add new entry"]]
 
+To edit an existing record, start by searching for its title, select the relevant item, and choose "Edit” - the green button to the right with a "pencil"-icon. 
+
+[[https://github.com/npolar/npdc-publication/blob/master/docs/img/Edit_small.png |alt="Edit entry"]]
+
+If you do not see any green buttons to the right at all when you are logged in, you are either not logged in or lack access rights. If so, please contact the Environmental Data Section.
+
 ##Tabs
 ###Title&ID
+When you have opened the publication for editing, start with filling in the DOI if applicable. An example of a DOI: 10.1016/j.coldregions.2016.06.006. Some journals write DOIs as "http://dx.doi.org/10.1016/j.coldregions.2016.06.006". If so, please do NOT include the prefix "http://dx.doi.org/" since it is only the resolver web address.
+
+A DOI is a permanent id to a paper, dataset or similar. That means if you have the DOI, you should be able to put "http://dx.doi.org/" in front of it, put it in the browser link search field and get the paper. F.ex. to search for DOI 10.1016/j.coldregions.2016.06.006 you use link "http://dx.doi.org/10.1016/j.coldregions.2016.06.006" for search.
+
+Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If not, fill in title. 
+
 ###Publication details
 ###People
 ###Organisations
