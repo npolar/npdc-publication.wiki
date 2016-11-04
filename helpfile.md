@@ -16,6 +16,9 @@ We are trying to keep the database in English, but if you want Norwegian texts, 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/language_detail.png |alt="Change language"]]
 
 ##Get started
+To enter a new record, choose "New" - the green "+"-icon button to the right (see picture below). 
+
+[[https://github.com/npolar/npdc-publication/blob/master/docs/img/New_small.png |alt="Add new entry"]]
 
 ##Tabs
 ###Title&ID
