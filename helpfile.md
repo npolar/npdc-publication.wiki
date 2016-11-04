@@ -41,23 +41,23 @@ Usually these are also filled in from the DOI. If not fill in the details.
 
 **Publication type:** Choose between peer-reviewed, book, editorial, in-book, in-report etc. It is mandatory to provide metadata for all peer-reviewed publications.
 
-**Published:** The date the publication was published in print. If the publication only exist online, use the date it was published online. Use YYYY-MM-DD.
+**Published:** The date the publication was published in print. If the publication only exist online, use the date it was published online. Use YYYY-MM-DD as date format.
 
-**Journal, name:** Name of journal, alt newspaper, magazine etc.
+**Journal, name:** Name of journal, alternatively newspaper, magazine etc.
 
-**NP series:** If the publication is an NP series report, please name the series here.
+**NP series:** If the publication is an NPI series report, please name the series here.
 
-**Series:** Name of the report series, alt name of the university report for PhD or master thesis.
+**Series:** Name of the report series if not NPI series, alternatively name of the university series for PhD or master or other thesis.
 
 **Series no:** Add the publication number/ID of the series.
 
-**Volume:** Volume is the year or the number of years the publication has existed.
+**Volume:** Volume is usually the number of years the publication has existed.
 
 **Issue:** Usually the number of the journal for that year.
 
-**Article no:** Some papers use article no instead of page numbers, especially if it is only a web publication.
+**Article no:** Some papers use article numbers instead of page numbers, especially if it is only a web publication.
 
-**Supplement:** Some journals
+**Supplement:** Some journals have special issues typically for certain subjects or conferences. These are usually called supplements and could be given a supplement number.
 
 **Total number of pages:** Some journals only use the number of pages to refer to a publication, rather than the actual page number.
 
@@ -72,16 +72,40 @@ Usually these are also filled in from the DOI. If not fill in the details.
 ###People
 Fill in names of all authors.
 
-For NPI staff, use: id: "npolar.no" email: <your e-mail name and @npolar.no>, f.ex. siri.uldal@npolar.no Remember that you have only one e-mail address option - it is the same as your login name. If you use another version, the publication will not show on your employee-page under "npolar.no" 
+**id:** Same as you login email address. Omit this one for now.
 
+**First name:** Author's first name.
+
+**Last name:** Author's last name.
+
+**Email:** This is only for NPI people. Add your email address that MUST be the same as your login e-mail address. If you do this, the paper should be included on your NPI employee page.
+
+**Roles:** Add role, usually authors.
+
+**Organisation:** If you want the publication to be registered as an NPI publication for search and available in the annual report you must add "npolar.no" here. For other organisations, there are no special code.
+ 
 ###Organisations
-if you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: npolar.no name: Norsk Polarinstitutt (alt Norwegian Polar Institute) roles: originator 
+**Id:** If you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: npolar.no name: Norsk Polarinstitutt (alt Norwegian Polar Institute) roles: originator 
+
+**Name:** Name of organisation.
+
+**Location:** Where the publisher or 
 
 ###Summaries
-abstract: The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI). overview for non-scientists: This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally. 
+**Language:** Language of the abstract.
+
+**Abstract:** The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI). 
+
+**Overview for non-scientists:** This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally. 
 
 ###Metadata
-NPI topics: tags to categorize the paper on NPIs home pages. tags: Free-text tags to make it easier to find the paper during search. NP research station: Fill in name of the research station if your paper is affiliated with any. draft: Set to "yes" the entry is only visible on the NPI Intranet, if "no" it will be visible on your employee page and NPI publication search. 
+**publication language:** Language of the publication, usually English.
+
+**NPI topics:** Select all that applies. These are used to label your paper on the NPI home pages, so more labels will make your paper more visible.
+
+**Programmes:** Include the section name(s) here so the paper will be added to the right section(s).
+
+**Tags:** Free-text tags to make it easier to find the paper during search. NP research station: Fill in name of the research station if your paper is affiliated with any. draft: Set to "yes" the entry is only visible on the NPI Intranet, if "no" it will be visible on your employee page and NPI publication search. 
 
 ###Links
 rel: affiliations with the paper. F.ex. related dataset, project etc. href: The link itself, f.ex. link to a project, https://data.npolar.no/project/207f3a4c-0757-473b-8bf9-b4f738798425 hreflang: Usually en (English) or no (Norwegian) title: The link title f.ex the project or dataset name. type: use "text/html" or leave blank. 
