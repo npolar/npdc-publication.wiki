@@ -126,5 +126,5 @@ All NPI employees have their own [home page](http://www.npolar.no/en/people/). I
 If you search [the NPI search](http://www.npolar.no/en/publications/), your publication should be included in the list if it is an NPI publication and thus also be included in the NPI annual report. The criteria for being an NPI publication is that NPI has supported the project financially or by salary so you could finish the activity/paper. If so go to "edit" and tab "organisations", field "id" and add "npolar.no" to the list of organisations. Set tab "organisations", field "roles" to "originator".
 
 ###3) Why is my publication not showing in our section search?
-If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity" and year 2016, you should get a section list for that year. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the sections that apply.
+If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply.
 
