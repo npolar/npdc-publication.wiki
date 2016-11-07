@@ -135,13 +135,13 @@ Contact Environmental Data Section if you have problems or need help.
 
 ##Frequently asked questions
 ###1) Why is my publication not showing on my NPI employee page?
-All NPI employees have their own [home page](http://www.npolar.no/en/people/). In order to make a publication visible in your NPI employee page, go to "edit" and select tab "people", field "email" and add your login name here. It is important that it is your login name and not another e-mail address you use. Save and now the paper should be included under "Publications" on your NPI employee page.
+All NPI employees have their own [home page](http://www.npolar.no/en/people/). In order to make a publication visible in your NPI employee page, go to "edit" and select tab "people", field "email" and add your login name here. It is important that it is your login name and not another e-mail address you use. Save and now the paper should be included under "Publications" on your NPI employee page. See also 4)
 
 ###2) Why is my publication not showing in the NPI search?
-If you search [the NPI search](http://www.npolar.no/en/publications/), your publication should be included in the list if it is an NPI publication and thus also be included in the NPI annual report. The criteria for being an NPI publication is that NPI has supported the project financially or by salary so you could finish the activity/paper. If so go to "edit" and tab "organisations", field "id" and add "npolar.no" to the list of organisations. Set tab "organisations", field "roles" to "originator".
+If you search [the NPI search](http://www.npolar.no/en/publications/), your publication should be included in the list if it is an NPI publication and thus also be included in the NPI annual report. The criteria for being an NPI publication is that NPI has supported the project financially or by salary so you could finish the activity/paper. If so go to "edit" and tab "organisations", field "id" and add "npolar.no" to the list of organisations. Set tab "organisations", field "roles" to "originator". See also 4)
 
 ###3) Why is my publication not showing in our section search?
-If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply.
+If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply. See also 4) 
 
 ###4) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?
 Log in to [the Norwegian Polar Data Center](https://data.npolar.no/home/). Search for your paper, go to "edit", tab "metadata", field "draft". If this field is set to "yes", the paper will not be visible on the Internet at all, only on the Intranet if you are logged in.
