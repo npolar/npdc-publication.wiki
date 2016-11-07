@@ -122,4 +122,6 @@ Contact Environmental Data Section if you have problems or need help.
 ###1) Why is my publication not showing on my NPI employee page?
 ###2) Why is my publication not showing in the NPI search?
 ###3) Why is my publication not showing in our section search?
+If you search http://www.npolar.no/en/publications/ and filter on f.ex. programme "Biodiversity" and year 2016, you should get a section list for that year. To get your paper included in the section list, go to tab <br /> "Metadata"-"Programmes" <br /> 
+and fill in the sections that apply.
 
