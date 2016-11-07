@@ -1,9 +1,9 @@
 Welcome to the npdc-publication wiki!
 
 Frequently asked questions: <br />
-1) Why is my publication not showing on my NPI employee page?<br />
-2) Why is my publication not showing in the NPI search?<br />
-3) Why is my publication not showing in our section search?<br />
+[1) Why is my publication not showing on my NPI employee page?](https://github.com/npolar/npdc-publication/wiki/helpfile#1-why-is-my-publication-not-showing-on-my-npi-employee-page)<br />
+[2) Why is my publication not showing in the NPI search?](https://github.com/npolar/npdc-publication/wiki/helpfile#2-why-is-my-publication-not-showing-in-the-npi-search)<br />
+[3) Why is my publication not showing in our section search?](https://github.com/npolar/npdc-publication/wiki/helpfile#3-why-is-my-publication-not-showing-in-our-section-search)<br />
 
 
 [Background](https://github.com/npolar/npdc-publication/wiki/helpfile#background) <br />
