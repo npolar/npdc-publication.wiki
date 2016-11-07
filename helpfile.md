@@ -143,6 +143,6 @@ If you search [the NPI search](http://www.npolar.no/en/publications/), your publ
 ###3) Why is my publication not showing in our section search?
 If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply.
 
-###4) Why does my paper does not show up at all on Internet/ why can't I find my paper when I want to edit it?
+###4) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?
 Log in to [the Norwegian Polar Data Center](https://data.npolar.no/home/). Search for your paper, go to "edit", tab "metadata", field "draft". If this field is set to "yes", the paper will not be visible on the Internet at all, only on the Intranet if you are logged in.
 
