@@ -72,48 +72,63 @@ Usually these are also filled in from the DOI. If not fill in the details.
 ###People
 Fill in names of all authors.
 
-**id:** Same as you login email address. Omit this one for now.
+**id:** Omit this one. Same as you login email address. 
 
 **First name:** Author's first name.
 
 **Last name:** Author's last name.
 
-**Email:** This is only for NPI people. Add your email address that MUST be the same as your login e-mail address. If you do this, the paper should be included on your NPI employee page.
+**Email:** This is only for NPI people. Add your email address that must be the same as your login e-mail address. If you do this, the paper should be included on your NPI employee page.
 
 **Roles:** Add role, usually authors.
 
-**Organisation:** If you want the publication to be registered as an NPI publication for search and available in the annual report you must add "npolar.no" here. For other organisations, there are no special code.
+**Organisation:** Set to "npolar.no" if NPI employee. For other organisations, there are no special code. 
  
 ###Organisations
-**Id:** If you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: npolar.no name: Norsk Polarinstitutt (alt Norwegian Polar Institute) roles: originator 
+**Id:** If you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: "npolar.no".
 
-**Name:** Name of organisation.
+**Name:** Name of organisation, Norsk Polarinstitutt (alt Norwegian Polar Institute) for NPI participation.
 
-**Location:** Where the publisher or 
+**Location:** Place of publication.
+
+**Roles:** NPI as an organisation should be set to "originator". 
 
 ###Summaries
 **Language:** Language of the abstract.
 
-**Abstract:** The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI). 
+**Abstract:** The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI).
 
-**Overview for non-scientists:** This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally. 
+**Language:** Set to "Norsk bokmål".  
+
+**Overview for non-scientists:** This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally, aka you should never add an overview that has not been through an internal quality check.
 
 ###Metadata
 **publication language:** Language of the publication, usually English.
 
-**NPI topics:** Select all that applies. These are used to label your paper on the NPI home pages, so more labels will make your paper more visible.
+**NPI topics:** Select all that applies. These are used to label your paper on the NPI home pages, so more labels will increase your papers visiblity.
 
-**Programmes:** Include the section name(s) here so the paper will be added to the right section(s).
+**Programmes:** Include the section name(s) here so the paper will be added to the right section(s). You can search for the section list on the [NPI publication search](http://www.npolar.no/no/publikasjoner/) and choose "filter"-"program".
 
-**Tags:** Free-text tags to make it easier to find the paper during search. NP research station: Fill in name of the research station if your paper is affiliated with any. draft: Set to "yes" the entry is only visible on the NPI Intranet, if "no" it will be visible on your employee page and NPI publication search. 
+**Tags:** Free-text tags to make it easier to find the paper during search. 
+
+**NP research station:** Fill in name of the research station if your paper is affiliated with any. 
+
+**draft:** If you set it to "yes" the entry will only be visible on the NPI Intranet. If set to "no" it will be visible on the Internet as well. 
 
 ###Links
-rel: affiliations with the paper. F.ex. related dataset, project etc. href: The link itself, f.ex. link to a project, https://data.npolar.no/project/207f3a4c-0757-473b-8bf9-b4f738798425 hreflang: Usually en (English) or no (Norwegian) title: The link title f.ex the project or dataset name. type: use "text/html" or leave blank. 
+**rel:** Link affiliations with the paper. F.ex. dataset or project related to the publication etc. 
+
+**href:** The link itself, f.ex. link to a project, https://data.npolar.no/project/207f3a4c-0757-473b-8bf9-b4f738798425. Please include the protocol in the link as well, f.ex. "https://" or "http://" or "ftp://"
+
+**hreflang:** The language of the link. Usually en (English) or no (Norwegian).
+
+**title:** The link title f.ex the project or dataset name. 
+
+**type:** Omit this field. Use "text/html" or leave blank. 
+
 
 ###Files
 Upload files related, usually the publication itself, usually in pdf format. Please upload the paper if it lacks a DOI nor is already uploaded in Brage.
-
-NOTE: For all projects, publications and datasets: The parameter "Draft" (Tab "metadata") should be set to "yes" if you do not want the information to be visible on the Internet. 
 
 ##Contact
 Contact Environmental Data Section if you have problems or need help.
@@ -127,4 +142,7 @@ If you search [the NPI search](http://www.npolar.no/en/publications/), your publ
 
 ###3) Why is my publication not showing in our section search?
 If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply.
+
+###4) Why does my paper does not show up at all on Internet/ why can't I find my paper when I want to edit it?
+Log in to [the Norwegian Polar Data Center](https://data.npolar.no/home/). Search for your paper, go to "edit", tab "metadata", field "draft". If this field is set to "yes", the paper will not be visible on the Internet at all, only on the Intranet if you are logged in.
 
