@@ -120,8 +120,11 @@ Contact Environmental Data Section if you have problems or need help.
 
 ##Frequently asked questions
 ###1) Why is my publication not showing on my NPI employee page?
+All NPI employees have their own [home page](http://www.npolar.no/en/people/). In order to make a publication visible in your NPI employee page, go to "edit" and select tab "people"-"email" and add your login name here. It is important that it is your login name and not another e-mail address you use. Save and now the paper should be included under "Publications" on your NPI employee page.
+
 ###2) Why is my publication not showing in the NPI search?
+If you search [the NPI search](http://www.npolar.no/en/publications/), your publication should be included in the list if it is an NPI publication and thus also be included in the annual report. The criteria for being an NPI publication is that NPI has supported the project financially or by salary so you could finish the activity/the paper. If so go to "edit" and tab "organisations"-"id" and add "npolar.no" to the list of organisations. Set "organisations"-"roles" to "originator".
+
 ###3) Why is my publication not showing in our section search?
-If you search http://www.npolar.no/en/publications/ and filter on f.ex. programme "Biodiversity" and year 2016, you should get a section list for that year. To get your paper included in the section list, go to tab <br /> "Metadata"-"Programmes" <br /> 
-and fill in the sections that apply.
+If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity" and year 2016, you should get a section list for that year. To get your paper included in the section list, go to "edit" and tab "Metadata"-"Programmes" and fill in the sections that apply.
 
