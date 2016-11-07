@@ -117,3 +117,9 @@ NOTE: For all projects, publications and datasets: The parameter "Draft" (Tab "m
 
 ##Contact
 Contact Environmental Data Section if you have problems or need help.
+
+##Frequently asked questions
+###1) Why is my publication not showing on my NPI employee page?
+###2) Why is my publication not showing in the NPI search?
+###3) Why is my publication not showing in our section search?
+
