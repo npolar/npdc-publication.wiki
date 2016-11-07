@@ -43,7 +43,7 @@ Usually these are also filled in from the DOI. If not fill in the details.
 
 **Published:** The date the publication was published in print. If the publication only exist online, use the date it was published online. Use YYYY-MM-DD as date format.
 
-**Journal, name:** Name of journal, alternatively newspaper, magazine etc.
+**Journal, name:** Name of journal, alternatively newspaper, website, magazine etc.
 
 **NP series:** If the publication is an NPI series report, please name the series here.
 
@@ -65,9 +65,9 @@ Usually these are also filled in from the DOI. If not fill in the details.
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/Save_delete_expand_small.png |alt="expand, contract, remove elements"]]
 
-**issn:** Add ISSN number if the publication has one.
+**issn:** The ISSN number if the publication has one.
 
-**isbn:** If it is a book/booklet, the publcation most likely has a ISBN number.
+**isbn:** If it is a book/booklet, the publication most likely has a ISBN number.
 
 ###People
 Fill in names of all authors.
