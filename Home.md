@@ -1,7 +1,7 @@
 Welcome to the npdc-publication wiki!
 
 Frequently asked questions: 
-1) Why is my publication not showing on my NPI employee page?
+1) Why is my publication not showing on my NPI employee page?<br />
 2) Why is my publication not showing in the NPI search?
 3) Why is my publication not showing in our section search?
 4) Why can't I find my publication's metadata when I know I wrote it?
