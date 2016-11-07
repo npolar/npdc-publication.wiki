@@ -24,7 +24,7 @@ To edit an existing record, start by searching for its title, select the relevan
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/Edit_small.png |alt="Edit entry"]]
 
-If you do not see any green buttons to the right at all when you are logged in, you are either not logged in or lack access rights. If so, please contact the Environmental Data Section.
+If you do not see any green buttons to the right at all when you are logged in, you are either not logged in or lack access rights. If so, please [contact us](https://github.com/npolar/npdc-publication/wiki/helpfile#contact).
 
 ##Tabs
 ###Title&ID
