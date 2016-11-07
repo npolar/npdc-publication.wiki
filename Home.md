@@ -4,7 +4,6 @@ Frequently asked questions: <br />
 1) Why is my publication not showing on my NPI employee page?<br />
 2) Why is my publication not showing in the NPI search?<br />
 3) Why is my publication not showing in our section search?<br />
-4) Why can't I find my publication's metadata when I know I wrote it?<br />
 
 
 [Background](https://github.com/npolar/npdc-publication/wiki/helpfile#background) <br />
