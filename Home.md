@@ -1,5 +1,8 @@
 Welcome to the npdc-publication wiki!
 
+General
+Use Firefox or Google Chrome. If you experience network delay, try to postpone working to a time when network load is low, f.ex. late or early. 
+
 Frequently asked questions: <br />
 [1) I have login problems](https://github.com/npolar/npdc-publication/wiki/helpfile#4-why-does-my-paper-not-show-up-at-all-on-internet-why-cant-i-find-my-paper-when-i-want-to-edit-it)<br />
 [2) Why is my publication not showing on my NPI employee page?](https://github.com/npolar/npdc-publication/wiki/helpfile#1-why-is-my-publication-not-showing-on-my-npi-employee-page)<br />
