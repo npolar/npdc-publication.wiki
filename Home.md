@@ -1,6 +1,6 @@
 Welcome to the npdc-publication wiki!
 
-General
+#General
 Use Firefox or Google Chrome. If you experience network delay, try to postpone working to a time when network load is low, f.ex. late or early. 
 
 Frequently asked questions: <br />
