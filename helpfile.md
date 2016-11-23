@@ -138,6 +138,9 @@ Contact Environmental Data Section if you have problems or need help.
 Your login is your e-mail address (typically "firstname.lastname@npolar.no"). Since you may have several e-mail addresses, please check with the Environmental Data Section if you are unsure. Go to the user icon top right on page 
 [https://data.npolar.no](https://data.npolar.no), write your login name and press "Email code" (see image below). You should then receive an email with a link to a one-time password. You can use the one-time password to get access. 
 
+
+[[https://github.com/npolar/npdc-publication/blob/master/docs/img/login.png | alt="Login"]]
+
 ###2) Why is my publication not showing on my NPI employee page?
 All NPI employees have their own [home page](http://www.npolar.no/en/people/). In order to make a publication visible in your NPI employee page, go to "edit" and select tab "people", field "email" and add your login name here. It is important that it is your login name and not another e-mail address you use. Save and now the paper should be included under "Publications" on your NPI employee page. See also 5).
 
