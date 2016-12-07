@@ -9,6 +9,7 @@ Use Firefox or Google Chrome. If you experience network delay, try to postpone w
 [3) Why is my publication not showing in the NPI search?](https://github.com/npolar/npdc-publication/wiki/helpfile#2-why-is-my-publication-not-showing-in-the-npi-search)<br />
 [4) Why is my publication not showing in our section search?](https://github.com/npolar/npdc-publication/wiki/helpfile#3-why-is-my-publication-not-showing-in-our-section-search)<br />
 [5) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?](https://github.com/npolar/npdc-publication/wiki/helpfile#4-why-does-my-paper-not-show-up-at-all-on-internet-why-cant-i-find-my-paper-when-i-want-to-edit-it)<br />
+[6) I want my papers listed in chronological order on my NPI employee page.](https://github.com/npolar/npdc-publication/wiki/helpfile#4-why-does-my-paper-not-show-up-at-all-on-internet-why-cant-i-find-my-paper-when-i-want-to-edit-it)<br />
 
 ####User manual
 [Background](https://github.com/npolar/npdc-publication/wiki/helpfile#background) <br />
