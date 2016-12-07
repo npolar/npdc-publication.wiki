@@ -149,3 +149,6 @@ If you search [the NPI search](http://www.npolar.no/en/publications/) and filter
 ###5) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?
 Remember to log in to [the Norwegian Polar Data Center](https://data.npolar.no/home/). Search for your paper, go to "edit", tab "metadata", field "draft". If this field is set to "yes", the paper will not be visible on the Internet at all, only on the Intranet if you are logged in.
 
+###6) I want my papers listed in chronological order on my NPI employee page.
+Use tab "Publication details" and set the full date YYYY-MM-DD here (f.ex. 2016-12-01) in the "published" field.
+
