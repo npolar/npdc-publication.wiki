@@ -15,7 +15,7 @@ We are trying to keep the database in English, but if you want Norwegian texts, 
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/language_detail.png |alt="Change language"]]
 
-##Get started
+## Get started
 To enter a new record, choose "New" - the green "+"-icon button to the right (see picture below). 
 
 [[https://github.com/npolar/npdc-publication/blob/master/docs/img/New_small.png |alt="Add new entry"]]
@@ -34,7 +34,7 @@ A DOI is a permanent id to a paper, dataset or similar. That means if you have t
 
 Fill in DOI and save (green button "disk-icon" to the right, see below). Refresh page and now you should be able to see you title automatically filled in. If you receive an error message or nothing happens, something has gone wrong. If so, contact the Environmental Data Section. If necessary, you may have to fill in the information manually. 
 
-** Title: ** Publication title
+**Title:** Publication title
 
 ### Publication details
 Usually these are also filled in from the DOI. If not fill in the details. 
@@ -69,7 +69,7 @@ Usually these are also filled in from the DOI. If not fill in the details.
 
 **isbn:** If it is a book/booklet, the publication most likely has a ISBN number.
 
-###People
+### People
 Fill in names of all authors.
 
 **id:** Omit this one. Same as you login email address. 
@@ -84,7 +84,7 @@ Fill in names of all authors.
 
 **Organisation:** Set to "npolar.no" if NPI employee. For other organisations, there are no special code. 
  
-###Organisations
+### Organisations
 **Id:** If you want your paper to be visible at the "http://www.npolar.no/no/publikasjoner/" (alt "http://www.npolar.no/en/publications/") you need to fill in NPI as an organisation: id: "npolar.no".
 
 **Name:** Name of organisation, Norsk Polarinstitutt (alt Norwegian Polar Institute) for NPI participation.
@@ -93,7 +93,7 @@ Fill in names of all authors.
 
 **Roles:** NPI as an organisation should be set to "originator". 
 
-###Summaries
+### Summaries
 **Language:** Language of the abstract.
 
 **Abstract:** The scientific abstract - usually cut & paste from the paper abstract (if not filled in automatically through the DOI).
@@ -102,7 +102,7 @@ Fill in names of all authors.
 
 **Overview for non-scientists:** This is the Norwegian summary to be submitted to the Ministry of Climate and Environment amongst others. They are selected by the section leaders and quality control is done by SMIR. To be filled in later if it has not been checked internally, aka you should never add an overview that has not been through an internal quality check.
 
-###Metadata
+### Metadata
 **publication language:** Language of the publication, usually English.
 
 **NPI topics:** Select all that applies. These are used to label your paper on the NPI home pages, so more labels will increase your papers visiblity.
@@ -115,7 +115,7 @@ Fill in names of all authors.
 
 **draft:** If you set it to "yes" the entry will only be visible on the NPI Intranet. If set to "no" it will be visible on the Internet as well. 
 
-###Links
+### Links
 **rel:** Link affiliations with the paper. F.ex. dataset or project related to the publication etc. 
 
 **href:** The link itself, f.ex. link to a project, https://data.npolar.no/project/207f3a4c-0757-473b-8bf9-b4f738798425. Please include the protocol in the link as well, f.ex. "https://" or "http://" or "ftp://"
@@ -127,28 +127,28 @@ Fill in names of all authors.
 **type:** Omit this field. Use "text/html" or leave blank. 
 
 
-###Files
+### Files
 Upload files related, usually the publication itself, usually in pdf format. Please upload the paper if it lacks a DOI nor is already uploaded in Brage.
 
-##Contact
+## Contact
 Contact Environmental Data Section if you have problems or need help.
 
-##Frequently asked questions
-###1) I have login problems.
+## Frequently asked questions
+### 1) I have login problems.
 Please see [login section](https://github.com/npolar/npdc-publication/wiki/helpfile#login)
 
-###2) Why is my publication not showing on my NPI employee page?
+### 2) Why is my publication not showing on my NPI employee page?
 All NPI employees have their own [home page](http://www.npolar.no/en/people/). In order to make a publication visible in your NPI employee page, go to "edit" and select tab "people", field "email" and add your login name here. It is important that it is your login name and not another e-mail address you use. Save and now the paper should be included under "Publications" on your NPI employee page. See also 5).
 
-###3) Why is my publication not showing in the NPI search?
+### 3) Why is my publication not showing in the NPI search?
 If you search [the NPI search](http://www.npolar.no/en/publications/), your publication should be included in the list if it is an NPI publication and thus also be included in the NPI annual report. The criteria for being an NPI publication is that NPI has supported the project financially or by salary so you could finish the activity/paper. If so go to "edit" and tab "organisations", field "id" and add "npolar.no" to the list of organisations. Set tab "organisations", field "roles" to "originator". See also 5).
 
-###4) Why is my publication not showing in our section search?
+### 4) Why is my publication not showing in our section search?
 If you search [the NPI search](http://www.npolar.no/en/publications/) and filter on f.ex. programme "Biodiversity", you should get a section list over publications. To get your paper included in the section list, go to "edit" and tab "Metadata", field "Programmes" and fill in the section(s) that apply. See also 5).
 
-###5) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?
+### 5) Why does my paper not show up at all on Internet/ why can't I find my paper when I want to edit it?
 Remember to log in to [the Norwegian Polar Data Center](https://data.npolar.no/home/). Search for your paper, go to "edit", tab "metadata", field "draft". If this field is set to "yes", the paper will not be visible on the Internet at all, only on the Intranet if you are logged in.
 
-###6) I want my papers listed in chronological order on my NPI employee page.
+### 6) I want my papers listed in chronological order on my NPI employee page.
 Use tab "Publication details" and set the full date YYYY-MM-DD here (f.ex. 2016-12-01) in the "published" field.
 
